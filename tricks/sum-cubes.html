@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sum of the first n cubes | Trickbook</title>
+  <meta name="description" content="It equals the square of the sum of 1 to n. Learn the sum of the first n cubes trick with 55 worked examples.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <script src="../assets/js/theme-init.js"></script>
+</head>
+<body class="is-trick" data-root="../" data-page="tricks">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html" aria-label="Trickbook home">
+      <svg class="logo" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false">
+        <rect x="2" y="2" width="28" height="28" rx="6" class="logo-bg"/>
+        <path d="M9 9l14 14M23 9L9 23" class="logo-x"/>
+        <rect x="6" y="24" width="20" height="3" rx="1.5" class="logo-mark"/>
+      </svg>
+      <span class="brand-name">Trickbook</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../tricks.html" aria-current="page">Tricks</a></li>
+        <li><a href="../practice.html">Practice</a></li>
+        <li><a href="../calculators.html">Calculators</a></li>
+        <li><a href="../formulas.html">Formulas</a></li>
+        <li><a href="../dashboard.html">Dashboard</a></li>
+      </ul>
+    </nav>
+    <form class="search" role="search" action="../search.html" method="get">
+      <label class="sr" for="q-header">Search tricks and examples</label>
+      <input id="q-header" name="q" type="search" placeholder="Search tricks" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <div class="tools">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch between light and dark theme">
+        <span class="icon-sun" aria-hidden="true">Light</span>
+        <span class="icon-moon" aria-hidden="true">Dark</span>
+      </button>
+      <div class="auth-slot" data-auth-slot>
+        <a class="btn ghost" href="../signin.html">Sign in</a>
+        <a class="btn" href="../signup.html">Create account</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap main">
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../tricks.html">Tricks</a></li>
+      <li><a href="../categories/series-and-sums.html">Series and Sums</a></li>
+      <li aria-current="page">Sum of the first n cubes</li>
+  </ol>
+</nav>
+<div class="two-col">
+  <article class="trick" data-trick="sum-cubes">
+    <header class="page-head">
+      <p class="meta">
+        <a class="badge" href="../categories/series-and-sums.html">Series and Sums</a>
+        <span class="badge level-2">Intermediate</span>
+      </p>
+      <h1>Sum of the first n cubes</h1>
+      <p class="lede">It equals the square of the sum of 1 to n.</p>
+      <p class="formula">1³ + 2³ + … + n³ = [n(n+1)/2]²</p>
+    </header>
+    <section class="demo" aria-labelledby="demo-h" data-live-demo>
+      <h2 id="demo-h">Try the trick now</h2>
+      <p class="q" data-demo-question>Loading a problem for you.</p>
+      <form class="answer-form" data-demo-form novalidate>
+        <label for="demo-ans">Your answer</label>
+        <div class="row">
+          <input id="demo-ans" type="text" autocomplete="off" data-demo-input>
+          <button class="btn" type="submit">Check answer</button>
+        </div>
+        <div class="actions">
+          <button class="btn ghost" type="button" data-demo-steps>Show the steps</button>
+          <button class="btn ghost" type="button" data-demo-new>New problem</button>
+        </div>
+      </form>
+      <p class="feedback" role="status" aria-live="polite" data-demo-feedback></p>
+      <ol class="step-list" data-demo-steplist hidden></ol>
+      <noscript><p class="muted">Turn on JavaScript to get a fresh problem each time. The worked examples below work without it.</p></noscript>
+    </section>
+    <section aria-labelledby="rule-h">
+      <h2 id="rule-h">How the method goes</h2>
+      <ol class="rule-list">
+    <li>Find n(n + 1)/2, the sum of 1 to n.</li>
+    <li>Square it.</li>
+      </ol>
+    </section>
+    <section aria-labelledby="why-h">
+      <h2 id="why-h">Why it works</h2>
+    <p>Nicomachus’s theorem: adding the next cube always increases the square of the triangular number to the next square.</p>
+    </section>
+    <section aria-labelledby="mist-h">
+      <h2 id="mist-h">Common slips</h2>
+      <ul>
+    <li>Squaring n(n + 1) without halving first.</li>
+      </ul>
+    </section>
+    <section aria-labelledby="use-h">
+      <h2 id="use-h">Where you would use it</h2>
+      <p>Neat checks in number puzzles and exam series questions.</p>
+    </section>
+    <section aria-labelledby="ex-h">
+      <h2 id="ex-h">Worked examples</h2>
+      <p>55 examples with full solutions. A few to start with:</p>
+      <ul class="plain">
+      <li><a href="../examples/sum-cubes/001.html">Find 1³ + 2³ + … + 42³</a></li>
+      <li><a href="../examples/sum-cubes/002.html">Find 1³ + 2³ + … + 97³</a></li>
+      <li><a href="../examples/sum-cubes/003.html">Find 1³ + 2³ + … + 50³</a></li>
+      <li><a href="../examples/sum-cubes/004.html">Find 1³ + 2³ + … + 35³</a></li>
+      <li><a href="../examples/sum-cubes/005.html">Find 1³ + 2³ + … + 79³</a></li>
+      </ul>
+      <p><a class="btn" href="../examples/sum-cubes/index.html">See all 55 examples</a></p>
+    </section>
+    <nav class="pager" aria-label="Trick navigation">
+      <a class="prev" href="sum-squares.html" rel="prev">Sum of the first n squares</a>
+      <a class="mid" href="../tricks.html">All tricks</a>
+      <a class="next" href="arithmetic-progression.html" rel="next">Sum of an arithmetic progression</a>
+    </nav>
+  </article>
+  <aside class="side" aria-label="Related">
+    <div class="card">
+      <h2>Use it</h2>
+      <ul class="plain">
+        <li><a href="../calculators.html?trick=sum-cubes">Step-by-step calculator</a></li>
+        <li><a href="../practice.html?trick=sum-cubes">Timed practice</a></li>
+        <li><a href="../examples/sum-cubes/index.html">All worked examples</a></li>
+      </ul>
+      <button class="btn ghost" type="button" data-bookmark data-url="tricks/sum-cubes.html" data-title="Sum of the first n cubes" aria-pressed="false">Save this trick</button>
+    </div>
+    <div class="card">
+      <h2>More in Series and Sums</h2>
+      <ul class="stack">
+      <li><a href="sum-natural.html">Sum of the first n numbers</a><span>Pair the ends: n(n+1) divided by 2.</span></li>
+      <li><a href="sum-odds.html">Sum of the first n odd numbers</a><span>It always equals n squared.</span></li>
+      <li><a href="sum-squares.html">Sum of the first n squares</a><span>n(n+1)(2n+1) divided by 6.</span></li>
+      <li><a href="arithmetic-progression.html">Sum of an arithmetic progression</a><span>Average of the first and last term, times the count.</span></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap cols">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">Trickbook</h2>
+      <p>Short, checked mental-maths methods with worked examples, practice sets and calculators that show every step.</p>
+      <p class="small">Version 1.0.0. Everything runs in your browser and your progress stays on this device.</p>
+    </section>
+    <section aria-labelledby="f-topics">
+      <h2 id="f-topics">Topics</h2>
+      <ul>
+        <li><a href="../categories/multiplication.html">Multiplication</a></li>
+        <li><a href="../categories/squares-and-algebra.html">Squares and Algebra</a></li>
+        <li><a href="../categories/series-and-sums.html">Series and Sums</a></li>
+        <li><a href="../categories/percentages-and-money.html">Percentages and Money</a></li>
+        <li><a href="../categories/divisibility.html">Divisibility</a></li>
+        <li><a href="../categories/number-theory.html">Number Theory</a></li>
+        <li><a href="../categories/everyday-arithmetic.html">Everyday Arithmetic</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-learn">
+      <h2 id="f-learn">Learn</h2>
+      <ul>
+        <li><a href="../tricks.html">All tricks</a></li>
+        <li><a href="../practice.html">Practice sets</a></li>
+        <li><a href="../calculators.html">Step-by-step calculators</a></li>
+        <li><a href="../formulas.html">Formula sheet</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-site">
+      <h2 id="f-site">Site</h2>
+      <ul>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../sitemap.html">Sitemap</a></li>
+        <li><a href="../dashboard.html">Your dashboard</a></li>
+        <li><a href="../search.html">Search</a></li>
+      </ul>
+    </section>
+  </div>
+  <div class="wrap legal">
+    <p>&copy; 2026 Trickbook. Built as a static site: open <code>index.html</code> to start.</p>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite" data-toast hidden></div>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/engine.js"></script>
+  <script src="../assets/js/trick.js"></script>
+</body>
+</html>

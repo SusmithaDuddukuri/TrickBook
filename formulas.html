@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formula sheet | Trickbook</title>
+  <meta name="description" content="A printable list of every mental-maths formula on the site.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script src="assets/js/theme-init.js"></script>
+</head>
+<body class="" data-root="" data-page="formulas">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Trickbook home">
+      <svg class="logo" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false">
+        <rect x="2" y="2" width="28" height="28" rx="6" class="logo-bg"/>
+        <path d="M9 9l14 14M23 9L9 23" class="logo-x"/>
+        <rect x="6" y="24" width="20" height="3" rx="1.5" class="logo-mark"/>
+      </svg>
+      <span class="brand-name">Trickbook</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tricks.html">Tricks</a></li>
+        <li><a href="practice.html">Practice</a></li>
+        <li><a href="calculators.html">Calculators</a></li>
+        <li><a href="formulas.html" aria-current="page">Formulas</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+      </ul>
+    </nav>
+    <form class="search" role="search" action="search.html" method="get">
+      <label class="sr" for="q-header">Search tricks and examples</label>
+      <input id="q-header" name="q" type="search" placeholder="Search tricks" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <div class="tools">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch between light and dark theme">
+        <span class="icon-sun" aria-hidden="true">Light</span>
+        <span class="icon-moon" aria-hidden="true">Dark</span>
+      </button>
+      <div class="auth-slot" data-auth-slot>
+        <a class="btn ghost" href="signin.html">Sign in</a>
+        <a class="btn" href="signup.html">Create account</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap main">
+<header class="page-head">
+  <h1>Formula sheet</h1>
+  <p class="lede">Every formula in one place. Use your browser’s print option for a paper copy.</p>
+</header>
+<section aria-labelledby="s-mul">
+  <h2 id="s-mul">Multiplication</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th scope="col">Trick</th><th scope="col">Formula</th><th scope="col">In one line</th><th scope="col">Try</th></tr>
+      </thead>
+      <tbody>
+      <tr>
+        <th scope="row"><a href="tricks/times-11.html">Multiply by 11</a></th>
+        <td class="formula-cell">ab × 11 = a | (a+b) | b</td>
+        <td>Add neighbouring digits and the answer appears.</td>
+        <td><a href="calculators.html?trick=times-11">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/times-5.html">Multiply by 5</a></th>
+        <td class="formula-cell">n × 5 = (n × 10) ÷ 2</td>
+        <td>Multiply by 10, then halve.</td>
+        <td><a href="calculators.html?trick=times-5">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/times-9.html">Multiply by 9</a></th>
+        <td class="formula-cell">n × 9 = n × 10 − n</td>
+        <td>One less than ten times the number.</td>
+        <td><a href="calculators.html?trick=times-9">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/times-25.html">Multiply by 25</a></th>
+        <td class="formula-cell">n × 25 = (n × 100) ÷ 4</td>
+        <td>Multiply by 100, then halve twice.</td>
+        <td><a href="calculators.html?trick=times-25">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/times-15.html">Multiply by 15</a></th>
+        <td class="formula-cell">n × 15 = n × 10 + (n × 10) ÷ 2</td>
+        <td>Ten times the number plus half of that.</td>
+        <td><a href="calculators.html?trick=times-15">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/times-99.html">Multiply by 99</a></th>
+        <td class="formula-cell">n × 99 = n × 100 − n</td>
+        <td>One hundred times the number, minus the number.</td>
+        <td><a href="calculators.html?trick=times-99">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/times-101.html">Multiply by 101</a></th>
+        <td class="formula-cell">ab × 101 = abab</td>
+        <td>Write a two-digit number twice.</td>
+        <td><a href="calculators.html?trick=times-101">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/near-100.html">Numbers near 100</a></th>
+        <td class="formula-cell">(100+x)(100+y) = (100+x+y) × 100 + xy</td>
+        <td>Use how far each number is from 100.</td>
+        <td><a href="calculators.html?trick=near-100">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/same-tens.html">Same tens, units add to 10</a></th>
+        <td class="formula-cell">(10t+u)(10t+10−u) = t(t+1) | u(10−u)</td>
+        <td>Multiply the tens digit by one more than itself, then the units.</td>
+        <td><a href="calculators.html?trick=same-tens">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/difference-of-squares.html">Equal distance from a middle number</a></th>
+        <td class="formula-cell">(m−d)(m+d) = m² − d²</td>
+        <td>Square the middle, subtract the square of the distance.</td>
+        <td><a href="calculators.html?trick=difference-of-squares">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/double-and-halve.html">Double and halve</a></th>
+        <td class="formula-cell">a × b = (a ÷ 2) × (2b)</td>
+        <td>Halve one number, double the other, repeat.</td>
+        <td><a href="calculators.html?trick=double-and-halve">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/round-and-adjust.html">Round and adjust</a></th>
+        <td class="formula-cell">a × b = a × r ± a × (difference)</td>
+        <td>Multiply by the round number, then fix the difference.</td>
+        <td><a href="calculators.html?trick=round-and-adjust">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/cross-multiply.html">Vertically and crosswise</a></th>
+        <td class="formula-cell">(10p+q)(10r+s) = pr | (ps+qr) | qs</td>
+        <td>Any two-digit product in three small steps.</td>
+        <td><a href="calculators.html?trick=cross-multiply">Calculator</a></td>
+      </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section aria-labelledby="s-sq">
+  <h2 id="s-sq">Squares and Algebra</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th scope="col">Trick</th><th scope="col">Formula</th><th scope="col">In one line</th><th scope="col">Try</th></tr>
+      </thead>
+      <tbody>
+      <tr>
+        <th scope="row"><a href="tricks/square-ending-5.html">Squares of numbers ending in 5</a></th>
+        <td class="formula-cell">(10t+5)² = t(t+1) | 25</td>
+        <td>Tens digit times one more, then write 25.</td>
+        <td><a href="calculators.html?trick=square-ending-5">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/square-near-50.html">Squares of numbers near 50</a></th>
+        <td class="formula-cell">(50+d)² = (25+d) × 100 + d²</td>
+        <td>Add the distance to 25, then append its square.</td>
+        <td><a href="calculators.html?trick=square-near-50">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/square-by-difference.html">Squares by moving to a multiple of 10</a></th>
+        <td class="formula-cell">n² = (n−d)(n+d) + d²</td>
+        <td>Shift down and up by the same amount, then add back.</td>
+        <td><a href="calculators.html?trick=square-by-difference">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/expand-square.html">Expanding (a ± b)²</a></th>
+        <td class="formula-cell">(a±b)² = a² ± 2ab + b²</td>
+        <td>Square the round number, add or subtract twice the product, add the small square.</td>
+        <td><a href="calculators.html?trick=expand-square">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/perfect-square-root.html">Square roots of perfect squares</a></th>
+        <td class="formula-cell">last digit → units choices; leading part → tens digit</td>
+        <td>The last digit and the leading digits give the root.</td>
+        <td><a href="calculators.html?trick=perfect-square-root">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/factor-quadratic.html">Factor x² + Bx + C by sum and product</a></th>
+        <td class="formula-cell">x² + Bx + C = (x+p)(x+q), p+q=B, pq=C</td>
+        <td>Find two numbers that multiply to C and add to B.</td>
+        <td><a href="calculators.html?trick=factor-quadratic">Calculator</a></td>
+      </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section aria-labelledby="s-series">
+  <h2 id="s-series">Series and Sums</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th scope="col">Trick</th><th scope="col">Formula</th><th scope="col">In one line</th><th scope="col">Try</th></tr>
+      </thead>
+      <tbody>
+      <tr>
+        <th scope="row"><a href="tricks/sum-natural.html">Sum of the first n numbers</a></th>
+        <td class="formula-cell">1 + 2 + … + n = n(n+1)/2</td>
+        <td>Pair the ends: n(n+1) divided by 2.</td>
+        <td><a href="calculators.html?trick=sum-natural">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/sum-odds.html">Sum of the first n odd numbers</a></th>
+        <td class="formula-cell">1 + 3 + 5 + … + (2n−1) = n²</td>
+        <td>It always equals n squared.</td>
+        <td><a href="calculators.html?trick=sum-odds">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/sum-squares.html">Sum of the first n squares</a></th>
+        <td class="formula-cell">1² + 2² + … + n² = n(n+1)(2n+1)/6</td>
+        <td>n(n+1)(2n+1) divided by 6.</td>
+        <td><a href="calculators.html?trick=sum-squares">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/sum-cubes.html">Sum of the first n cubes</a></th>
+        <td class="formula-cell">1³ + 2³ + … + n³ = [n(n+1)/2]²</td>
+        <td>It equals the square of the sum of 1 to n.</td>
+        <td><a href="calculators.html?trick=sum-cubes">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/arithmetic-progression.html">Sum of an arithmetic progression</a></th>
+        <td class="formula-cell">S = n(a + l)/2, l = a + (n−1)d</td>
+        <td>Average of the first and last term, times the count.</td>
+        <td><a href="calculators.html?trick=arithmetic-progression">Calculator</a></td>
+      </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section aria-labelledby="s-pct">
+  <h2 id="s-pct">Percentages and Money</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th scope="col">Trick</th><th scope="col">Formula</th><th scope="col">In one line</th><th scope="col">Try</th></tr>
+      </thead>
+      <tbody>
+      <tr>
+        <th scope="row"><a href="tricks/percent-swap.html">Swap the percentage</a></th>
+        <td class="formula-cell">x% of y = y% of x</td>
+        <td>x% of y equals y% of x.</td>
+        <td><a href="calculators.html?trick=percent-swap">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/percent-building-blocks.html">Percentages from 10% and 5%</a></th>
+        <td class="formula-cell">(10a + 5)% of y = a × (10% of y) + (5% of y)</td>
+        <td>Build 15%, 35% or 85% from tenths and halves of tenths.</td>
+        <td><a href="calculators.html?trick=percent-building-blocks">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/discount-price.html">Price after a discount</a></th>
+        <td class="formula-cell">price after d% off = price − d% of price</td>
+        <td>Take off the discount in easy pieces.</td>
+        <td><a href="calculators.html?trick=discount-price">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/successive-percentages.html">Successive percentage changes</a></th>
+        <td class="formula-cell">net % = a + b + ab/100</td>
+        <td>Add the two changes, then add their product over 100.</td>
+        <td><a href="calculators.html?trick=successive-percentages">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/rule-of-72.html">The rule of 72</a></th>
+        <td class="formula-cell">years to double ≈ 72 ÷ r</td>
+        <td>Years to double your money is about 72 divided by the rate.</td>
+        <td><a href="calculators.html?trick=rule-of-72">Calculator</a></td>
+      </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section aria-labelledby="s-div">
+  <h2 id="s-div">Divisibility</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th scope="col">Trick</th><th scope="col">Formula</th><th scope="col">In one line</th><th scope="col">Try</th></tr>
+      </thead>
+      <tbody>
+      <tr>
+        <th scope="row"><a href="tricks/divisible-by-3.html">Divisibility by 3</a></th>
+        <td class="formula-cell">divisible by 3?</td>
+        <td>Add the digits.</td>
+        <td><a href="calculators.html?trick=divisible-by-3">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/divisible-by-9.html">Divisibility by 9</a></th>
+        <td class="formula-cell">divisible by 9?</td>
+        <td>Add the digits and check for 9.</td>
+        <td><a href="calculators.html?trick=divisible-by-9">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/divisible-by-4.html">Divisibility by 4</a></th>
+        <td class="formula-cell">divisible by 4?</td>
+        <td>Check the last two digits.</td>
+        <td><a href="calculators.html?trick=divisible-by-4">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/divisible-by-8.html">Divisibility by 8</a></th>
+        <td class="formula-cell">divisible by 8?</td>
+        <td>Check the last three digits.</td>
+        <td><a href="calculators.html?trick=divisible-by-8">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/divisible-by-6.html">Divisibility by 6</a></th>
+        <td class="formula-cell">divisible by 6?</td>
+        <td>Even and divisible by 3.</td>
+        <td><a href="calculators.html?trick=divisible-by-6">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/divisible-by-11.html">Divisibility by 11</a></th>
+        <td class="formula-cell">divisible by 11?</td>
+        <td>Alternating sum of digits.</td>
+        <td><a href="calculators.html?trick=divisible-by-11">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/divisible-by-7.html">Divisibility by 7</a></th>
+        <td class="formula-cell">divisible by 7?</td>
+        <td>Double the last digit and subtract.</td>
+        <td><a href="calculators.html?trick=divisible-by-7">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/casting-out-nines.html">Casting out nines</a></th>
+        <td class="formula-cell">root(a) × root(b) ≡ root(a×b) (mod 9)</td>
+        <td>Check a product by comparing digit roots.</td>
+        <td><a href="calculators.html?trick=casting-out-nines">Calculator</a></td>
+      </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section aria-labelledby="s-nt">
+  <h2 id="s-nt">Number Theory</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th scope="col">Trick</th><th scope="col">Formula</th><th scope="col">In one line</th><th scope="col">Try</th></tr>
+      </thead>
+      <tbody>
+      <tr>
+        <th scope="row"><a href="tricks/hcf-euclid.html">HCF by repeated division</a></th>
+        <td class="formula-cell">gcd(a, b) = gcd(b, a mod b)</td>
+        <td>Divide, keep the remainder, repeat.</td>
+        <td><a href="calculators.html?trick=hcf-euclid">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/lcm-from-hcf.html">LCM from the HCF</a></th>
+        <td class="formula-cell">LCM × HCF = a × b</td>
+        <td>Multiply the numbers, divide by the HCF.</td>
+        <td><a href="calculators.html?trick=lcm-from-hcf">Calculator</a></td>
+      </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section aria-labelledby="s-day">
+  <h2 id="s-day">Everyday Arithmetic</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th scope="col">Trick</th><th scope="col">Formula</th><th scope="col">In one line</th><th scope="col">Try</th></tr>
+      </thead>
+      <tbody>
+      <tr>
+        <th scope="row"><a href="tricks/add-by-compensation.html">Add or subtract by compensation</a></th>
+        <td class="formula-cell">a + b = a + r − (r − b)</td>
+        <td>Use the nearby round number, then fix it.</td>
+        <td><a href="calculators.html?trick=add-by-compensation">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/subtract-from-power-of-ten.html">Subtract from 100, 1000 or 10000</a></th>
+        <td class="formula-cell">10^k − n: subtract each digit from 9, the last non-zero digit from 10</td>
+        <td>All from 9, last one from 10.</td>
+        <td><a href="calculators.html?trick=subtract-from-power-of-ten">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/mean-by-assumed-value.html">Averages with an assumed mean</a></th>
+        <td class="formula-cell">mean = A + (sum of differences) ÷ n</td>
+        <td>Work with small differences from a guess.</td>
+        <td><a href="calculators.html?trick=mean-by-assumed-value">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/speed-conversion.html">km/h and m/s conversions</a></th>
+        <td class="formula-cell">km/h × 5/18 = m/s; m/s × 18/5 = km/h</td>
+        <td>Multiply by 5/18 one way, by 18/5 the other.</td>
+        <td><a href="calculators.html?trick=speed-conversion">Calculator</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="tricks/add-fractions-crosswise.html">Add fractions crosswise</a></th>
+        <td class="formula-cell">a/b + c/d = (ad + bc) / bd</td>
+        <td>Cross-multiply, add, and divide by the product of the bottoms.</td>
+        <td><a href="calculators.html?trick=add-fractions-crosswise">Calculator</a></td>
+      </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap cols">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">Trickbook</h2>
+      <p>Short, checked mental-maths methods with worked examples, practice sets and calculators that show every step.</p>
+      <p class="small">Version 1.0.0. Everything runs in your browser and your progress stays on this device.</p>
+    </section>
+    <section aria-labelledby="f-topics">
+      <h2 id="f-topics">Topics</h2>
+      <ul>
+        <li><a href="categories/multiplication.html">Multiplication</a></li>
+        <li><a href="categories/squares-and-algebra.html">Squares and Algebra</a></li>
+        <li><a href="categories/series-and-sums.html">Series and Sums</a></li>
+        <li><a href="categories/percentages-and-money.html">Percentages and Money</a></li>
+        <li><a href="categories/divisibility.html">Divisibility</a></li>
+        <li><a href="categories/number-theory.html">Number Theory</a></li>
+        <li><a href="categories/everyday-arithmetic.html">Everyday Arithmetic</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-learn">
+      <h2 id="f-learn">Learn</h2>
+      <ul>
+        <li><a href="tricks.html">All tricks</a></li>
+        <li><a href="practice.html">Practice sets</a></li>
+        <li><a href="calculators.html">Step-by-step calculators</a></li>
+        <li><a href="formulas.html">Formula sheet</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-site">
+      <h2 id="f-site">Site</h2>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+        <li><a href="dashboard.html">Your dashboard</a></li>
+        <li><a href="search.html">Search</a></li>
+      </ul>
+    </section>
+  </div>
+  <div class="wrap legal">
+    <p>&copy; 2026 Trickbook. Built as a static site: open <code>index.html</code> to start.</p>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite" data-toast hidden></div>
+  <script src="assets/js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Easy tricks for maths formulae | Trickbook</title>
+  <meta name="description" content="Short mental-maths shortcuts with worked examples, practice sets and step-by-step calculators.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script src="assets/js/theme-init.js"></script>
+</head>
+<body class="is-home" data-root="" data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Trickbook home">
+      <svg class="logo" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false">
+        <rect x="2" y="2" width="28" height="28" rx="6" class="logo-bg"/>
+        <path d="M9 9l14 14M23 9L9 23" class="logo-x"/>
+        <rect x="6" y="24" width="20" height="3" rx="1.5" class="logo-mark"/>
+      </svg>
+      <span class="brand-name">Trickbook</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="tricks.html">Tricks</a></li>
+        <li><a href="practice.html">Practice</a></li>
+        <li><a href="calculators.html">Calculators</a></li>
+        <li><a href="formulas.html">Formulas</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+      </ul>
+    </nav>
+    <form class="search" role="search" action="search.html" method="get">
+      <label class="sr" for="q-header">Search tricks and examples</label>
+      <input id="q-header" name="q" type="search" placeholder="Search tricks" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <div class="tools">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch between light and dark theme">
+        <span class="icon-sun" aria-hidden="true">Light</span>
+        <span class="icon-moon" aria-hidden="true">Dark</span>
+      </button>
+      <div class="auth-slot" data-auth-slot>
+        <a class="btn ghost" href="signin.html">Sign in</a>
+        <a class="btn" href="signup.html">Create account</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap main">
+<section class="hero" aria-labelledby="hero-h" data-home-demo>
+  <div class="hero-copy">
+    <h1 id="hero-h">Do it in your head. Check it on paper.</h1>
+    <p class="lede">Type any number and watch a shortcut solve it, one step at a time. 44 methods, 2362 worked examples.</p>
+    <ul class="hero-links">
+      <li><a class="btn" href="tricks.html">Browse all tricks</a></li>
+      <li><a class="btn ghost" href="practice.html">Start a practice set</a></li>
+    </ul>
+  </div>
+  <div class="paper" aria-live="polite">
+    <form class="hero-form" data-hero-form novalidate>
+      <label for="hero-n">Number to multiply by 11</label>
+      <div class="row">
+        <input id="hero-n" type="text" inputmode="numeric" value="47" autocomplete="off" data-hero-input>
+        <button class="btn" type="submit">Show me</button>
+      </div>
+    </form>
+    <p class="error" data-hero-error role="alert" hidden></p>
+    <ol class="step-list compact" data-hero-steps></ol>
+    <p class="final" data-hero-answer></p>
+    <p class="actions"><button class="btn ghost" type="button" data-hero-other>Show a different trick</button></p>
+  </div>
+</section>
+<section aria-labelledby="topics-h">
+  <h2 id="topics-h">Pick a topic</h2>
+  <ul class="topic-grid">
+    <li class="topic">
+      <h3><a href="categories/multiplication.html">Multiplication</a></h3>
+      <p>13 tricks</p>
+    </li>
+    <li class="topic">
+      <h3><a href="categories/squares-and-algebra.html">Squares and Algebra</a></h3>
+      <p>6 tricks</p>
+    </li>
+    <li class="topic">
+      <h3><a href="categories/series-and-sums.html">Series and Sums</a></h3>
+      <p>5 tricks</p>
+    </li>
+    <li class="topic">
+      <h3><a href="categories/percentages-and-money.html">Percentages and Money</a></h3>
+      <p>5 tricks</p>
+    </li>
+    <li class="topic">
+      <h3><a href="categories/divisibility.html">Divisibility</a></h3>
+      <p>8 tricks</p>
+    </li>
+    <li class="topic">
+      <h3><a href="categories/number-theory.html">Number Theory</a></h3>
+      <p>2 tricks</p>
+    </li>
+    <li class="topic">
+      <h3><a href="categories/everyday-arithmetic.html">Everyday Arithmetic</a></h3>
+      <p>5 tricks</p>
+    </li>
+  </ul>
+</section>
+<section aria-labelledby="feat-h">
+  <h2 id="feat-h">Good first tricks</h2>
+  <ul class="card-grid">
+    <li class="trick-card">
+      <h3><a href="tricks/times-11.html">Multiply by 11</a></h3>
+      <p>Add neighbouring digits and the answer appears.</p>
+      <p class="formula small">ab × 11 = a | (a+b) | b</p>
+    </li>
+    <li class="trick-card">
+      <h3><a href="tricks/square-ending-5.html">Squares of numbers ending in 5</a></h3>
+      <p>Tens digit times one more, then write 25.</p>
+      <p class="formula small">(10t+5)² = t(t+1) | 25</p>
+    </li>
+    <li class="trick-card">
+      <h3><a href="tricks/near-100.html">Numbers near 100</a></h3>
+      <p>Use how far each number is from 100.</p>
+      <p class="formula small">(100+x)(100+y) = (100+x+y) × 100 + xy</p>
+    </li>
+    <li class="trick-card">
+      <h3><a href="tricks/percent-building-blocks.html">Percentages from 10% and 5%</a></h3>
+      <p>Build 15%, 35% or 85% from tenths and halves of tenths.</p>
+      <p class="formula small">(10a + 5)% of y = a × (10% of y) + (5% of y)</p>
+    </li>
+    <li class="trick-card">
+      <h3><a href="tricks/divisible-by-7.html">Divisibility by 7</a></h3>
+      <p>Double the last digit and subtract.</p>
+      <p class="formula small">divisible by 7?</p>
+    </li>
+    <li class="trick-card">
+      <h3><a href="tricks/sum-natural.html">Sum of the first n numbers</a></h3>
+      <p>Pair the ends: n(n+1) divided by 2.</p>
+      <p class="formula small">1 + 2 + … + n = n(n+1)/2</p>
+    </li>
+  </ul>
+</section>
+<section aria-labelledby="how-h" class="how">
+  <h2 id="how-h">How to learn with this site</h2>
+  <ol class="rule-list">
+    <li><strong>Read a trick.</strong> Each one has a rule, a reason it works and common slips.</li>
+    <li><strong>Try a live problem.</strong> Every trick page generates a fresh problem and shows the steps on request.</li>
+    <li><strong>Work through examples.</strong> Answer first, then compare with the full solution.</li>
+    <li><strong>Practise against the clock.</strong> Build a set by topic and see your score on the dashboard.</li>
+  </ol>
+</section>
+<section aria-labelledby="stats-h" class="stats">
+  <h2 id="stats-h">Your progress on this device</h2>
+  <p data-home-progress>Sign in or practise as a guest to start tracking progress.</p>
+  <p><a class="btn ghost" href="dashboard.html">Open dashboard</a></p>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap cols">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">Trickbook</h2>
+      <p>Short, checked mental-maths methods with worked examples, practice sets and calculators that show every step.</p>
+      <p class="small">Version 1.0.0. Everything runs in your browser and your progress stays on this device.</p>
+    </section>
+    <section aria-labelledby="f-topics">
+      <h2 id="f-topics">Topics</h2>
+      <ul>
+        <li><a href="categories/multiplication.html">Multiplication</a></li>
+        <li><a href="categories/squares-and-algebra.html">Squares and Algebra</a></li>
+        <li><a href="categories/series-and-sums.html">Series and Sums</a></li>
+        <li><a href="categories/percentages-and-money.html">Percentages and Money</a></li>
+        <li><a href="categories/divisibility.html">Divisibility</a></li>
+        <li><a href="categories/number-theory.html">Number Theory</a></li>
+        <li><a href="categories/everyday-arithmetic.html">Everyday Arithmetic</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-learn">
+      <h2 id="f-learn">Learn</h2>
+      <ul>
+        <li><a href="tricks.html">All tricks</a></li>
+        <li><a href="practice.html">Practice sets</a></li>
+        <li><a href="calculators.html">Step-by-step calculators</a></li>
+        <li><a href="formulas.html">Formula sheet</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-site">
+      <h2 id="f-site">Site</h2>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+        <li><a href="dashboard.html">Your dashboard</a></li>
+        <li><a href="search.html">Search</a></li>
+      </ul>
+    </section>
+  </div>
+  <div class="wrap legal">
+    <p>&copy; 2026 Trickbook. Built as a static site: open <code>index.html</code> to start.</p>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite" data-toast hidden></div>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/engine.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>

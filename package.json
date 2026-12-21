@@ -1,0 +1,13 @@
+{
+  "name": "trickbook",
+  "version": "1.0.0",
+  "description": "Easy tricks for maths formulae: a static site with worked examples, practice and calculators.",
+  "private": true,
+  "scripts": {
+    "build": "node tools/build.js 55",
+    "test:engine": "node tools/test-engine.js",
+    "test:links": "python3 tools/check-links.py",
+    "serve": "python3 serve.py",
+    "loc": "sh tools/loc.sh"
+  }
+}

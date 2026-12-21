@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practice | Trickbook</title>
+  <meta name="description" content="Timed practice sets built from every trick on the site.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script src="assets/js/theme-init.js"></script>
+</head>
+<body class="" data-root="" data-page="practice">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Trickbook home">
+      <svg class="logo" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false">
+        <rect x="2" y="2" width="28" height="28" rx="6" class="logo-bg"/>
+        <path d="M9 9l14 14M23 9L9 23" class="logo-x"/>
+        <rect x="6" y="24" width="20" height="3" rx="1.5" class="logo-mark"/>
+      </svg>
+      <span class="brand-name">Trickbook</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tricks.html">Tricks</a></li>
+        <li><a href="practice.html" aria-current="page">Practice</a></li>
+        <li><a href="calculators.html">Calculators</a></li>
+        <li><a href="formulas.html">Formulas</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+      </ul>
+    </nav>
+    <form class="search" role="search" action="search.html" method="get">
+      <label class="sr" for="q-header">Search tricks and examples</label>
+      <input id="q-header" name="q" type="search" placeholder="Search tricks" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <div class="tools">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch between light and dark theme">
+        <span class="icon-sun" aria-hidden="true">Light</span>
+        <span class="icon-moon" aria-hidden="true">Dark</span>
+      </button>
+      <div class="auth-slot" data-auth-slot>
+        <a class="btn ghost" href="signin.html">Sign in</a>
+        <a class="btn" href="signup.html">Create account</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap main">
+<header class="page-head">
+  <h1>Practice</h1>
+  <p class="lede">Build a set, answer as many as you can, and see which steps to review.</p>
+</header>
+<section class="practice" data-practice>
+  <form class="setup" data-setup novalidate>
+    <div class="field">
+      <label for="p-scope">What to practise</label>
+      <select id="p-scope" data-scope>
+        <option value="">All topics</option>
+        <option value="cat:mul">Topic: Multiplication</option>
+        <option value="cat:sq">Topic: Squares and Algebra</option>
+        <option value="cat:series">Topic: Series and Sums</option>
+        <option value="cat:pct">Topic: Percentages and Money</option>
+        <option value="cat:div">Topic: Divisibility</option>
+        <option value="cat:nt">Topic: Number Theory</option>
+        <option value="cat:day">Topic: Everyday Arithmetic</option>
+        <option value="trick:times-11">Trick: Multiply by 11</option>
+        <option value="trick:times-5">Trick: Multiply by 5</option>
+        <option value="trick:times-9">Trick: Multiply by 9</option>
+        <option value="trick:times-25">Trick: Multiply by 25</option>
+        <option value="trick:times-15">Trick: Multiply by 15</option>
+        <option value="trick:times-99">Trick: Multiply by 99</option>
+        <option value="trick:times-101">Trick: Multiply by 101</option>
+        <option value="trick:near-100">Trick: Numbers near 100</option>
+        <option value="trick:same-tens">Trick: Same tens, units add to 10</option>
+        <option value="trick:difference-of-squares">Trick: Equal distance from a middle number</option>
+        <option value="trick:double-and-halve">Trick: Double and halve</option>
+        <option value="trick:round-and-adjust">Trick: Round and adjust</option>
+        <option value="trick:cross-multiply">Trick: Vertically and crosswise</option>
+        <option value="trick:square-ending-5">Trick: Squares of numbers ending in 5</option>
+        <option value="trick:square-near-50">Trick: Squares of numbers near 50</option>
+        <option value="trick:square-by-difference">Trick: Squares by moving to a multiple of 10</option>
+        <option value="trick:expand-square">Trick: Expanding (a ± b)²</option>
+        <option value="trick:perfect-square-root">Trick: Square roots of perfect squares</option>
+        <option value="trick:factor-quadratic">Trick: Factor x² + Bx + C by sum and product</option>
+        <option value="trick:sum-natural">Trick: Sum of the first n numbers</option>
+        <option value="trick:sum-odds">Trick: Sum of the first n odd numbers</option>
+        <option value="trick:sum-squares">Trick: Sum of the first n squares</option>
+        <option value="trick:sum-cubes">Trick: Sum of the first n cubes</option>
+        <option value="trick:arithmetic-progression">Trick: Sum of an arithmetic progression</option>
+        <option value="trick:percent-swap">Trick: Swap the percentage</option>
+        <option value="trick:percent-building-blocks">Trick: Percentages from 10% and 5%</option>
+        <option value="trick:discount-price">Trick: Price after a discount</option>
+        <option value="trick:successive-percentages">Trick: Successive percentage changes</option>
+        <option value="trick:rule-of-72">Trick: The rule of 72</option>
+        <option value="trick:divisible-by-3">Trick: Divisibility by 3</option>
+        <option value="trick:divisible-by-9">Trick: Divisibility by 9</option>
+        <option value="trick:divisible-by-4">Trick: Divisibility by 4</option>
+        <option value="trick:divisible-by-8">Trick: Divisibility by 8</option>
+        <option value="trick:divisible-by-6">Trick: Divisibility by 6</option>
+        <option value="trick:divisible-by-11">Trick: Divisibility by 11</option>
+        <option value="trick:divisible-by-7">Trick: Divisibility by 7</option>
+        <option value="trick:casting-out-nines">Trick: Casting out nines</option>
+        <option value="trick:hcf-euclid">Trick: HCF by repeated division</option>
+        <option value="trick:lcm-from-hcf">Trick: LCM from the HCF</option>
+        <option value="trick:add-by-compensation">Trick: Add or subtract by compensation</option>
+        <option value="trick:subtract-from-power-of-ten">Trick: Subtract from 100, 1000 or 10000</option>
+        <option value="trick:mean-by-assumed-value">Trick: Averages with an assumed mean</option>
+        <option value="trick:speed-conversion">Trick: km/h and m/s conversions</option>
+        <option value="trick:add-fractions-crosswise">Trick: Add fractions crosswise</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="p-count">Number of questions</label>
+      <select id="p-count" data-count>
+        <option value="5">5 questions</option>
+        <option value="10" selected>10 questions</option>
+        <option value="20">20 questions</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="p-time">Time limit per question</label>
+      <select id="p-time" data-time>
+        <option value="0">No limit</option>
+        <option value="30">30 seconds</option>
+        <option value="60" selected>60 seconds</option>
+        <option value="120">2 minutes</option>
+      </select>
+    </div>
+    <button class="btn" type="submit">Start practice</button>
+  </form>
+  <div class="session" data-session hidden>
+    <div class="session-bar">
+      <p data-progress>Question 1 of 10</p>
+      <p data-timer class="timer" aria-live="off">60</p>
+    </div>
+    <p class="q" data-question></p>
+    <form class="answer-form" data-answer-form novalidate>
+      <label for="p-ans">Your answer</label>
+      <div class="row">
+        <input id="p-ans" type="text" autocomplete="off" data-answer>
+        <button class="btn" type="submit">Submit</button>
+      </div>
+      <p class="muted small" data-answer-hint></p>
+      <div class="actions">
+        <button class="btn ghost" type="button" data-skip>Skip</button>
+        <button class="btn ghost" type="button" data-quit>End practice</button>
+      </div>
+    </form>
+    <div class="review" data-review hidden>
+      <p class="feedback" data-feedback role="status" aria-live="polite"></p>
+      <ol class="step-list" data-steps></ol>
+      <p><button class="btn" type="button" data-next>Next question</button></p>
+    </div>
+  </div>
+  <div class="results" data-results hidden>
+    <h2>Results</h2>
+    <p class="score" data-score></p>
+    <p data-summary></p>
+    <ul class="plain" data-missed></ul>
+    <p class="actions">
+      <button class="btn" type="button" data-again>Practise again</button>
+      <a class="btn ghost" href="dashboard.html">View dashboard</a>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap cols">
+    <section aria-labelledby="f-about">
+      <h2 id="f-about">Trickbook</h2>
+      <p>Short, checked mental-maths methods with worked examples, practice sets and calculators that show every step.</p>
+      <p class="small">Version 1.0.0. Everything runs in your browser and your progress stays on this device.</p>
+    </section>
+    <section aria-labelledby="f-topics">
+      <h2 id="f-topics">Topics</h2>
+      <ul>
+        <li><a href="categories/multiplication.html">Multiplication</a></li>
+        <li><a href="categories/squares-and-algebra.html">Squares and Algebra</a></li>
+        <li><a href="categories/series-and-sums.html">Series and Sums</a></li>
+        <li><a href="categories/percentages-and-money.html">Percentages and Money</a></li>
+        <li><a href="categories/divisibility.html">Divisibility</a></li>
+        <li><a href="categories/number-theory.html">Number Theory</a></li>
+        <li><a href="categories/everyday-arithmetic.html">Everyday Arithmetic</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-learn">
+      <h2 id="f-learn">Learn</h2>
+      <ul>
+        <li><a href="tricks.html">All tricks</a></li>
+        <li><a href="practice.html">Practice sets</a></li>
+        <li><a href="calculators.html">Step-by-step calculators</a></li>
+        <li><a href="formulas.html">Formula sheet</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="f-site">
+      <h2 id="f-site">Site</h2>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+        <li><a href="dashboard.html">Your dashboard</a></li>
+        <li><a href="search.html">Search</a></li>
+      </ul>
+    </section>
+  </div>
+  <div class="wrap legal">
+    <p>&copy; 2026 Trickbook. Built as a static site: open <code>index.html</code> to start.</p>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite" data-toast hidden></div>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/engine.js"></script>
+  <script src="assets/js/practice.js"></script>
+</body>
+</html>
